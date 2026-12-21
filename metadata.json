@@ -1,0 +1,16 @@
+{
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "image_size": [
+    128,
+    128
+  ],
+  "color_mode": "grayscale",
+  "normalization": "convert pixels to float32 and divide by 255",
+  "test_accuracy": 0.3731,
+  "model_note": "Experimental training-support model. Test evaluation showed poor performance; the model failed to predict meningioma and no-tumor classes. Not for diagnosis or clinical decision-making."
+}
